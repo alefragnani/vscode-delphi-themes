@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Delphi Themes for Visual Studio Code. Make VS Code look like Delphi with Default, Classic, Twilight, Ocean and Plus color themes, crafted for the Pascal extension.">
+    <title>Delphi Themes for VS Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="#top" aria-label="Delphi Themes home">
+                <img src="images/icon.png" alt="Delphi Themes icon" class="brand-mark">
+                <span class="brand-copy">
+                    <strong>Delphi Themes</strong>
+                    <!-- <span>for VS Code</span> -->
+                </span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="top-nav" aria-label="Open menu" title="Open menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <nav id="top-nav" class="top-nav" aria-label="Primary navigation">
+                <a href="#features">Features</a>
+                <a href="#faq">FAQ</a>
+                <a href="#donate"><i class="fa-solid fa-heart" aria-hidden="true"></i> Donate</a>
+            </nav>
+            <div class="header-actions">
+                <a href="https://github.com/alefragnani/vscode-delphi-themes" aria-label="GitHub" title="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true" style="font-size: 24px;"></i>
+                </a>
+            </div>
+        </header>
+
+        <main id="top">
+            <section class="hero">
+                <div class="hero-copy">
+                    <p class="eyebrow">Visual Studio Code Extension</p>
+                    <h1>Make VS Code look like Delphi.</h1>
+                    <p class="hero-text">
+                        A set of themes inspired by the original Delphi colors, specially crafted for the
+                        <a class="text-link" href="https://marketplace.visualstudio.com/items?itemName=alefragnani.pascal">Pascal</a> extension.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="https://marketplace.visualstudio.com/items?itemName=alefragnani.delphi-themes">Get it on Marketplace</a>
+                        <a class="button button-muted" href="https://marketplace.visualstudio.com/items?itemName=alefragnani.pascal">Pascal Extension</a>
+                    </div>
+                    <ul class="hero-points" aria-label="Delphi Themes highlights">
+                        <li>Delphi, Classic, Twilight, and Ocean color themes</li>
+                        <li>Darker Plus variants for Classic, Twilight, and Ocean</li>
+                        <li>Editor, syntax highlighting, and UI colors true to Delphi&apos;s IDE</li>
+                    </ul>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card hero-card-shot">
+                        <img src="images/delphi-themes-default.png" alt="Delphi Themes default theme screenshot">
+                    </div>
+                </div>
+            </section>
+
+            <section class="announcement">
+                <p class="eyebrow">What&apos;s new in 1.5</p>
+                <div class="announcement-grid">
+                    <article>
+                        <h2>Stack Frame color and Plus Themes</h2>
+                        <p>The default theme gained a dedicated Stack Frame background color for clearer debugging, alongside the full set of darker Plus Themes.</p>
+                    </article>
+                    <ul>
+                        <li>Stack Frame background color</li>
+                        <li>Plus Themes included</li>
+                        <li>Status Bar color tweaks</li>
+                        <li>Improved default theme contrast</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="feature-index" id="features">
+                <div class="section-heading">
+                    <p class="eyebrow">Features</p>
+                    <h2>Jump to the key themes.</h2>
+                </div>
+                <div class="feature-grid">
+                    <a class="feature-card" href="#classic-themes">
+                        <span class="feature-number">01</span>
+                        <h3>Default &amp; Classic</h3>
+                        <p>The original Delphi look and its classic counterpart, both built on the light <code>vs</code> UI theme.</p>
+                    </a>
+                    <a class="feature-card" href="#twilight-theme">
+                        <span class="feature-number">02</span>
+                        <h3>Twilight Theme</h3>
+                        <p>A softer palette that keeps the Delphi identity while easing eye strain during long sessions.</p>
+                    </a>
+                    <a class="feature-card" href="#ocean-theme">
+                        <span class="feature-number">03</span>
+                        <h3>Ocean Theme</h3>
+                        <p>A cooler, blue-toned variation of the Delphi color set for a different editor mood.</p>
+                    </a>
+                    <a class="feature-card" href="#plus-themes">
+                        <span class="feature-number">04</span>
+                        <h3>Plus Themes</h3>
+                        <p>Darker <code>vs-dark</code> counterparts of Classic, Twilight, and Ocean for low-light coding.</p>
+                    </a>
+                </div>
+            </section>
+
+            <section class="spotlight spotlight-reverse" id="classic-themes">
+                <div class="spotlight-copy">
+                    <p class="eyebrow">Default &amp; Classic</p>
+                    <h2>The original Delphi look, right inside VS Code.</h2>
+                    <p>
+                        Delphi Themes starts with the <strong>Delphi</strong> theme, matching the classic IDE colors editors know
+                        from Delphi, plus a <strong>Delphi (Classic)</strong> variant for an even closer match to the older IDE versions.
+                    </p>
+                    <div class="detail-list">
+                        <div>
+                            <h3>Delphi</h3>
+                            <p>The default theme, tuned for editor readability and faithful syntax colors, built on the light <code>vs</code> UI theme.</p>
+                        </div>
+                        <div>
+                            <h3>Delphi (Classic)</h3>
+                            <p>A close match to the classic Delphi IDE color scheme, for those who want the most nostalgic experience.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="spotlight-visual stack">
+                    <figure class="media-card">
+                        <img src="images/delphi-themes-default.png" alt="Delphi default theme screenshot">
+                    </figure>
+                    <figure class="media-card">
+                        <img src="images/delphi-themes-classic.png" alt="Delphi Classic theme screenshot">
+                    </figure>
+                </div>
+            </section>
+
+            <section class="spotlight" id="twilight-theme">
+                <div class="spotlight-copy">
+                    <p class="eyebrow">Twilight theme</p>
+                    <h2>A softer take on the Delphi palette.</h2>
+                    <p>
+                        <strong>Delphi (Twilight)</strong> keeps the Delphi identity while easing contrast for long coding sessions,
+                        with readable terminal colors and consistent syntax highlighting for Pascal code.
+                    </p>
+                    <div class="command-list">
+                        <article>
+                            <h3>Highlights</h3>
+                            <ul>
+                                <li>Softer contrast than the default theme</li>
+                                <li>Consistent syntax colors for Pascal code</li>
+                                <li>Readable terminal foreground and background</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+                <div class="spotlight-visual">
+                    <figure class="media-card">
+                        <img src="images/delphi-themes-twilight.png" alt="Delphi Twilight theme screenshot">
+                    </figure>
+                </div>
+            </section>
+
+            <section class="settings-section" id="ocean-theme">
+                <div class="section-heading">
+                    <p class="eyebrow">Ocean theme</p>
+                    <h2>A cooler, blue-toned variation of the Delphi color set.</h2>
+                </div>
+                <div class="settings-grid">
+                    <article>
+                        <h3>Delphi (Ocean)</h3>
+                        <ul>
+                            <li>Blue-leaning palette for a different editor mood</li>
+                            <li>Light <code>vs</code> UI theme, same as Default and Classic</li>
+                            <li>Same Delphi-inspired syntax highlighting rules</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Editor coverage</h3>
+                        <ul>
+                            <li>Editor foreground and background</li>
+                            <li>Syntax highlighting scopes for Pascal code</li>
+                            <li>Stack Frame background color for debugging</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>UI coverage</h3>
+                        <ul>
+                            <li>Activity Bar and Side Bar</li>
+                            <li>Status Bar</li>
+                            <li>Tabs and editor groups</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Terminal</h3>
+                        <ul>
+                            <li>Readable terminal colors across all themes</li>
+                            <li>Fixed low-contrast issues in Classic and Twilight</li>
+                            <li>Consistent ANSI colors for common shells</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section class="sidebar-section" id="plus-themes">
+                <div class="spotlight-copy">
+                    <p class="eyebrow">Plus themes</p>
+                    <h2>Darker variants for low-light coding.</h2>
+                    <p>
+                        <strong>Delphi+ (Classic)</strong>, <strong>Delphi+ (Twilight)</strong>, and <strong>Delphi+ (Ocean)</strong>
+                        bring the same Delphi-inspired palettes to a darker <code>vs-dark</code> UI theme.
+                    </p>
+                </div>
+                <div class="sidebar-grid">
+                    <figure class="media-card">
+                        <img src="images/delphi-themes-plus-classic.png" alt="Delphi+ Classic theme screenshot">
+                    </figure>
+                    <figure class="media-card">
+                        <img src="images/delphi-themes-plus-twilight.png" alt="Delphi+ Twilight theme screenshot">
+                    </figure>
+                    <figure class="media-card">
+                        <img src="images/delphi-themes-plus-ocean.png" alt="Delphi+ Ocean theme screenshot">
+                    </figure>
+                </div>
+            </section>
+
+            <section class="feature-index faq-section" id="faq">
+                <div class="section-heading">
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Quick answers for common questions.</h2>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary>What is Delphi Themes?</summary>
+                        <p>Delphi Themes is a Visual Studio Code extension that makes the editor look like Delphi, with color themes specially crafted to pair with the <a href="https://marketplace.visualstudio.com/items?itemName=alefragnani.pascal" class="text-link">Pascal</a> extension.</p>
+                    </details>
+                    <details>
+                        <summary>How many themes are included?</summary>
+                        <p>Seven themes in total: Delphi, Delphi (Classic), Delphi (Twilight), and Delphi (Ocean) on the light <code>vs</code> UI theme, plus Delphi+ (Classic), Delphi+ (Twilight), and Delphi+ (Ocean) on the darker <code>vs-dark</code> UI theme.</p>
+                    </details>
+                    <details>
+                        <summary>What's new in the latest version?</summary>
+                        <p>Version 1.5 adds a Stack Frame background color to improve debugging readability, building on the Plus Themes introduced in earlier releases.</p>
+                    </details>
+                    <details>
+                        <summary>Are Plus Themes different from the original ones?</summary>
+                        <p>Yes. Plus Themes reuse the same Delphi-inspired colors but run on the darker <code>vs-dark</code> UI theme, giving Classic, Twilight, and Ocean a low-light alternative.</p>
+                    </details>
+                    <details>
+                        <summary>Is Delphi Themes free and open source?</summary>
+                        <p>Yes. Delphi Themes is free and open source. If you find it useful, consider supporting its development through the donation links below.</p>
+                    </details>
+                    <details>
+                        <summary>Does it work on VS Code forks like Cursor, Windsurf, and Antigravity?</summary>
+                        <p>Yes! It works on all VS Code forks, ensuring compatibility and seamless integration with your favorite tools.</p>
+                    </details>
+                    <details>
+                        <summary>I have a feature request, bug report, or suggestion.</summary>
+                        <p>If you have a feature request, bug report, or suggestion, please submit it through our <a href="https://github.com/alefragnani/vscode-delphi-themes/issues" class="text-link">GitHub Issues</a> page. We appreciate your feedback!</p>
+                    </details>
+                    <details>
+                        <summary>I have a question that's not listed here.</summary>
+                        <p>If you have a question that's not covered in the FAQ, feel free to reach out through our support channels at <a href="https://github.com/alefragnani/vscode-delphi-themes/discussions" class="text-link">GitHub Discussions</a>. We're here to help!</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="support-section" id="donate">
+                <div class="section-heading">
+                    <p class="eyebrow">Donate</p>
+                    <h2>Support the extension if you find it useful.</h2>
+                </div>
+                <div class="support-grid">
+                    <article>
+                        <h3>Why support it</h3>
+                        <p>Delphi Themes is open source, and your support helps keep maintenance, improvements, and compatibility with new VS Code releases moving forward.</p>
+                        <div class="link-row">
+                            <a class="text-link" href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=EP57F3B6FXKTU&amp;lc=US&amp;item_name=Alessandro%20Fragnani&amp;item_number=vscode%20extensions&amp;currency_code=USD&amp;bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted">PayPal</a>
+                            <a class="text-link" href="https://github.com/sponsors/alefragnani">GitHub Sponsors</a>
+                            <a class="text-link" href="https://www.patreon.com/alefragnani">Patreon</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        
+    </div>
+    <footer class="site-footer">
+        <div class="footer-social">
+            <a href="https://twitter.com/alefragnani" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="https://github.com/alefragnani" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/alefragnani/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+          </div>
+          <div class="footer-copy">&copy; 2026 Alessandro Fragnani</div>
+    </footer>
+    <script>
+        (() => {
+            const header = document.querySelector(".site-header");
+            const navToggle = document.querySelector(".nav-toggle");
+            const topNav = document.querySelector("#top-nav");
+
+            if (!(header instanceof HTMLElement) || !(navToggle instanceof HTMLButtonElement) || !(topNav instanceof HTMLElement)) {
+                return;
+            }
+
+            const mobileQuery = window.matchMedia("(max-width: 900px)");
+
+            const setExpanded = (expanded) => {
+                navToggle.setAttribute("aria-expanded", String(expanded));
+                header.classList.toggle("nav-open", expanded);
+                navToggle.setAttribute("aria-label", expanded ? "Close menu" : "Open menu");
+                navToggle.setAttribute("title", expanded ? "Close menu" : "Open menu");
+            };
+
+            const closeMenu = () => setExpanded(false);
+
+            navToggle.addEventListener("click", () => {
+                const expanded = navToggle.getAttribute("aria-expanded") === "true";
+                setExpanded(!expanded);
+            });
+
+            topNav.addEventListener("click", (event) => {
+                const target = event.target;
+                if (target instanceof HTMLElement && target.closest("a")) {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener("keydown", (event) => {
+                if (event.key === "Escape") {
+                    closeMenu();
+                }
+            });
+
+            document.addEventListener("click", (event) => {
+                if (!mobileQuery.matches || !(event.target instanceof Node)) {
+                    return;
+                }
+
+                if (!header.contains(event.target)) {
+                    closeMenu();
+                }
+            });
+
+            mobileQuery.addEventListener("change", () => {
+                if (!mobileQuery.matches) {
+                    closeMenu();
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
