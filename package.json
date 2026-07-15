@@ -18,7 +18,7 @@
         "theme",
         "delphi"
     ],
-    "icon": "images/icon.png",
+    "icon": "docs/images/icon.png",
     "license": "SEE LICENSE IN LICENSE.md",
     "homepage": "https://github.com/alefragnani/vscode-delphi-themes/blob/master/README.md",
     "repository": {
