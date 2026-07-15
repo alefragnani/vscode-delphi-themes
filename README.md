@@ -40,33 +40,33 @@ A set of themes inspired by the original Delphi colors, specially crafted for th
 
 ### Default
 
-![Default](images/delphi-themes-default.png)
+![Default](docs/images/delphi-themes-default.png)
 
 ### Classic
 
-![Default](images/delphi-themes-classic.png)
+![Default](docs/images/delphi-themes-classic.png)
 
 ### Twilight
 
-![Default](images/delphi-themes-twilight.png)
+![Default](docs/images/delphi-themes-twilight.png)
 
 ### Ocean
 
-![Default](images/delphi-themes-ocean.png)
+![Default](docs/images/delphi-themes-ocean.png)
 
 ## Plus Themes
 
 ### Classic+
 
-![Default](images/delphi-themes-plus-classic.png)
+![Default](docs/images/delphi-themes-plus-classic.png)
 
 ### Twilight+
 
-![Default](images/delphi-themes-plus-twilight.png)
+![Default](docs/images/delphi-themes-plus-twilight.png)
 
 ### Ocean+
 
-![Default](images/delphi-themes-plus-ocean.png)
+![Default](docs/images/delphi-themes-plus-ocean.png)
 
 # License
 

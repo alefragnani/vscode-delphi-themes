@@ -13,3 +13,10 @@ package-lock.json
 webpack.config.js
 .github/
 .devcontainer/
+
+# agents
+AGENTS.md
+
+# gh-pages
+docs/index.html
+docs/styles.css
