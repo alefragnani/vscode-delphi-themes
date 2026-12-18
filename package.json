@@ -74,5 +74,9 @@
                 "path": "./themes/delphi-plus-ocean-color-theme.json"
             }
         ]
+    },
+    "devDependencies": {
+        "@vscode/vsce": "4.1.1",
+        "ovsx": "1.5.0"
     }
 }
