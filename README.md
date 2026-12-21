@@ -7,8 +7,9 @@
   <a title="Learn more about Delphi Themes" href="http://github.com/alefragnani/vscode-delphi-themes"><img src="https://raw.githubusercontent.com/alefragnani/vscode-delphi-themes/master/images/vscode-delphi-themes-logo-readme.png" alt="Delphi Themes Logo" width="70%" /></a>
 </p>
 
-# What's new in Delphi Themes 1.5
+# What's new in Delphi Themes 1.6
 
+* Adds support for the Agents window
 * Adds Stack Frame background color
 * **Plus Themes** included
 
@@ -67,6 +68,14 @@ A set of themes inspired by the original Delphi colors, specially crafted for th
 ### Ocean+
 
 ![Default](docs/images/delphi-themes-plus-ocean.png)
+
+## Agents Window
+
+### Classic +
+
+![Default](docs/images/delphi-themes-agents-window.png)
+
+> All themes supports Agents Window
 
 # License
 

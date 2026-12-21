@@ -1,3 +1,7 @@
+## [1.6.0] - 2026-12-21
+### Added
+- Add support for the Agents window (issue [#19](https://github.com/alefragnani/vscode-delphi-themes/issues/19))
+
 ## [1.5.0] - 2024-03-20
 ### Added
 - Stack Frame background color (issue [#5](https://github.com/alefragnani/vscode-delphi-themes/issues/5))
