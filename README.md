@@ -75,7 +75,7 @@ A set of themes inspired by the original Delphi colors, specially crafted for th
 
 ![Default](docs/images/delphi-themes-agents-window.png)
 
-> All themes supports Agents Window
+> All themes support the Agents window
 
 # License
 
